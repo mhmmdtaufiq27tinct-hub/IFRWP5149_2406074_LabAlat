@@ -59,55 +59,55 @@
         <mxCell id="endno" parent="laneS" style="ellipse;html=1;shape=endState;fillColor=#000000;strokeColor=#000000;" value="" vertex="1">
           <mxGeometry as="geometry" x="520" y="1050" width="36" height="36" />
         </mxCell>
-        <mxCell id="e0" parent="1" style="endArrow=open;endFill=1;endSize=6;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;" value="" edge="1" source="start" target="a">
+        <mxCell id="e0" parent="1" style="endArrow=open;endFill=0;endSize=10;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;" value="" edge="1" source="start" target="a">
           <mxGeometry as="geometry" relative="1" width="50" height="50" />
         </mxCell>
-        <mxCell id="e1" parent="1" style="endArrow=open;endFill=1;endSize=6;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;" value="" edge="1" source="a" target="b">
+        <mxCell id="e1" parent="1" style="endArrow=open;endFill=0;endSize=10;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;" value="" edge="1" source="a" target="b">
           <mxGeometry as="geometry" relative="1" width="50" height="50" />
         </mxCell>
-        <mxCell id="e2" parent="1" style="endArrow=open;endFill=1;endSize=6;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;" value="" edge="1" source="b" target="d">
+        <mxCell id="e2" parent="1" style="endArrow=open;endFill=0;endSize=10;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;" value="" edge="1" source="b" target="d">
           <mxGeometry as="geometry" relative="1" width="50" height="50" />
         </mxCell>
-        <mxCell id="e3" parent="1" style="endArrow=open;endFill=1;endSize=6;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;" value="[tambah]" edge="1" source="d" target="add">
+        <mxCell id="e3" parent="1" style="endArrow=open;endFill=0;endSize=10;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;" value="[tambah]" edge="1" source="d" target="add">
           <mxGeometry as="geometry" relative="1" width="50" height="50" />
         </mxCell>
-        <mxCell id="e4" parent="1" style="endArrow=open;endFill=1;endSize=6;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;" value="[ubah]" edge="1" source="d" target="edit">
+        <mxCell id="e4" parent="1" style="endArrow=open;endFill=0;endSize=10;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;" value="[ubah]" edge="1" source="d" target="edit">
           <mxGeometry as="geometry" relative="1" width="50" height="50" />
         </mxCell>
-        <mxCell id="e5" parent="1" style="endArrow=open;endFill=1;endSize=6;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;" value="[hapus]" edge="1" source="d" target="del">
+        <mxCell id="e5" parent="1" style="endArrow=open;endFill=0;endSize=10;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;" value="[hapus]" edge="1" source="d" target="del">
           <mxGeometry as="geometry" relative="1" width="50" height="50" />
         </mxCell>
-        <mxCell id="e6" parent="1" style="endArrow=open;endFill=1;endSize=6;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;" value="" edge="1" source="add" target="va">
+        <mxCell id="e6" parent="1" style="endArrow=open;endFill=0;endSize=10;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;" value="" edge="1" source="add" target="va">
           <mxGeometry as="geometry" relative="1" width="50" height="50" />
         </mxCell>
-        <mxCell id="e7" parent="1" style="endArrow=open;endFill=1;endSize=6;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;" value="" edge="1" source="edit" target="ve">
+        <mxCell id="e7" parent="1" style="endArrow=open;endFill=0;endSize=10;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;" value="" edge="1" source="edit" target="ve">
           <mxGeometry as="geometry" relative="1" width="50" height="50" />
         </mxCell>
-        <mxCell id="e8" parent="1" style="endArrow=open;endFill=1;endSize=6;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;" value="" edge="1" source="del" target="vd">
+        <mxCell id="e8" parent="1" style="endArrow=open;endFill=0;endSize=10;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;" value="" edge="1" source="del" target="vd">
           <mxGeometry as="geometry" relative="1" width="50" height="50" />
         </mxCell>
-        <mxCell id="e9" parent="1" style="endArrow=open;endFill=1;endSize=6;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;" value="" edge="1" source="vd" target="gd">
+        <mxCell id="e9" parent="1" style="endArrow=open;endFill=0;endSize=10;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;" value="" edge="1" source="vd" target="gd">
           <mxGeometry as="geometry" relative="1" width="50" height="50" />
         </mxCell>
-        <mxCell id="e10" parent="1" style="endArrow=open;endFill=1;endSize=6;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;" value="[ada data aktif]" edge="1" source="gd" target="reject">
+        <mxCell id="e10" parent="1" style="endArrow=open;endFill=0;endSize=10;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;" value="[ada data aktif]" edge="1" source="gd" target="reject">
           <mxGeometry as="geometry" relative="1" width="50" height="50" />
         </mxCell>
-        <mxCell id="e11" parent="1" style="endArrow=open;endFill=1;endSize=6;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;" value="[tidak ada data aktif]" edge="1" source="gd" target="delete">
+        <mxCell id="e11" parent="1" style="endArrow=open;endFill=0;endSize=10;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;" value="[tidak ada data aktif]" edge="1" source="gd" target="delete">
           <mxGeometry as="geometry" relative="1" width="50" height="50" />
         </mxCell>
-        <mxCell id="e12" parent="1" style="endArrow=open;endFill=1;endSize=6;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;" value="" edge="1" source="va" target="result">
+        <mxCell id="e12" parent="1" style="endArrow=open;endFill=0;endSize=10;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;" value="" edge="1" source="va" target="result">
           <mxGeometry as="geometry" relative="1" width="50" height="50" />
         </mxCell>
-        <mxCell id="e13" parent="1" style="endArrow=open;endFill=1;endSize=6;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;" value="" edge="1" source="ve" target="result">
+        <mxCell id="e13" parent="1" style="endArrow=open;endFill=0;endSize=10;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;" value="" edge="1" source="ve" target="result">
           <mxGeometry as="geometry" relative="1" width="50" height="50" />
         </mxCell>
-        <mxCell id="e14" parent="1" style="endArrow=open;endFill=1;endSize=6;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;" value="" edge="1" source="delete" target="result">
+        <mxCell id="e14" parent="1" style="endArrow=open;endFill=0;endSize=10;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;" value="" edge="1" source="delete" target="result">
           <mxGeometry as="geometry" relative="1" width="50" height="50" />
         </mxCell>
-        <mxCell id="e15" parent="1" style="endArrow=open;endFill=1;endSize=6;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;" value="" edge="1" source="result" target="endok">
+        <mxCell id="e15" parent="1" style="endArrow=open;endFill=0;endSize=10;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;" value="" edge="1" source="result" target="endok">
           <mxGeometry as="geometry" relative="1" width="50" height="50" />
         </mxCell>
-        <mxCell id="e16" parent="1" style="endArrow=open;endFill=1;endSize=6;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;" value="" edge="1" source="reject" target="endno">
+        <mxCell id="e16" parent="1" style="endArrow=open;endFill=0;endSize=10;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;" value="" edge="1" source="reject" target="endno">
           <mxGeometry as="geometry" relative="1" width="50" height="50" />
         </mxCell>
       </root>
