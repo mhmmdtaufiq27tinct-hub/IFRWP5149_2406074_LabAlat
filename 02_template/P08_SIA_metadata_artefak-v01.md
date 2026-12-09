@@ -9,6 +9,6 @@
 | Kakas | draw.io; ekspor PNG |
 | Pembuat | Muhammad Taufiq, 2406074, Kelas C |
 | Versi dan tanggal | v01 / 02/12/2026 |
-| Asumsi atau batas | Sumber tidak merinci field data mahasiswa; `dataMahasiswa: String` dipakai sebagai atribut umum. KHS adalah dokumen keluaran, bukan class. Kalender Akademik tetap keputusan terbuka. |
-| Pemeriksaan atau cakupan | Dua class, atribut dan method bertipe serta ber-visibility, enumeration status publikasi, association, multiplisitas, alasan relasi, package, responsibility, dan catatan desain diperiksa terhadap Jobsheet P08. |
-| Riwayat revisi | v01 dibuat dan diperiksa mandiri pada 02/12/2026. |
+| Asumsi atau batas | Diagram diperluas melebihi minimum Jobsheet P08 (dua class) agar mencakup UC07–UC13. Class tambahan: `MataKuliah`, `Dosen`, `KalenderAkademik`, dan `SistemHasilStudi` (kontrol). Rincian field mahasiswa tidak tersedia di sumber, sehingga `nim`, `nama`, `programStudi`, dan `dataAkademikAktif` dipakai sebagai atribut desain. KHS tetap dokumen keluaran, bukan class. |
+| Pemeriksaan atau cakupan | Atribut dan method bertipe serta ber-visibility, enumeration status publikasi, association dengan multiplisitas, alasan relasi, package, responsibility, dan catatan desain diperiksa. Keterlacakan seluruh UC07–UC13 dicatat pada README P08. |
+| Riwayat revisi | v01 dibuat dan diperiksa mandiri pada 02/12/2026. Revisi 09/12/2026: label multiplisitas association diselaraskan pada sumber draw.io; diagram diperluas dengan class pendukung UC07–UC13, tata letak dirapikan agar lebih padat, lalu PNG diekspor ulang. |
